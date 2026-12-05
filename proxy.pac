@@ -1,1 +1,1 @@
-function FindProxyForURL(url, host) { return "PROXY 213.111.146.36:23357; DIRECT"; }
+function FindProxyForURL(url, host) { return "PROXY 213.111.146.36:20861; DIRECT"; }
